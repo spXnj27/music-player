@@ -1,0 +1,18 @@
+const songs = [
+  { title: "SoundHelix Song 1", artist: "T. Schürger", story: "rise", img: "https://picsum.photos/300/300?random=1", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" },
+  { title: "SoundHelix Song 2", artist: "T. Schürger", story: "rise", img: "https://picsum.photos/300/300?random=2", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" },
+  { title: "SoundHelix Song 3", artist: "T. Schürger", story: "morph", img: "https://picsum.photos/300/300?random=3", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" },
+  { title: "SoundHelix Song 4", artist: "T. Schürger", story: "rise", img: "https://picsum.photos/300/300?random=4", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" },
+  { title: "SoundHelix Song 5", artist: "T. Schürger", story: "storm", img: "https://picsum.photos/300/300?random=5", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3" },
+  { title: "SoundHelix Song 6", artist: "T. Schürger", story: "rise", img: "https://picsum.photos/300/300?random=6", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3" },
+  { title: "SoundHelix Song 7", artist: "T. Schürger", story: "storm", img: "https://picsum.photos/300/300?random=7", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3" },
+  { title: "SoundHelix Song 8", artist: "T. Schürger", story: "morph", img: "https://picsum.photos/300/300?random=8", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" },
+  { title: "SoundHelix Song 9", artist: "T. Schürger", story: "rise", img: "https://picsum.photos/300/300?random=9", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" },
+  { title: "SoundHelix Song 10", artist: "T. Schürger", story: "rise", img: "https://picsum.photos/300/300?random=10", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3" },
+  { title: "SoundHelix Song 11", artist: "T. Schürger", story: "storm", img: "https://picsum.photos/300/300?random=11", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3" },
+  { title: "SoundHelix Song 12", artist: "T. Schürger", story: "storm", img: "https://picsum.photos/300/300?random=12", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3" },
+  { title: "SoundHelix Song 13", artist: "T. Schürger", story: "storm", img: "https://picsum.photos/300/300?random=13", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3" },
+  { title: "SoundHelix Song 14", artist: "T. Schürger", story: "morph", img: "https://picsum.photos/300/300?random=14", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3" },
+  { title: "SoundHelix Song 15", artist: "T. Schürger", story: "morph", img: "https://picsum.photos/300/300?random=15", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3" },
+  { title: "SoundHelix Song 16", artist: "T. Schürger", story: "morph", img: "https://picsum.photos/300/300?random=16", audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3" },
+];
