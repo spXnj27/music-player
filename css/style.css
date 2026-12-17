@@ -1,0 +1,78 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Chewy', cursive;
+}
+
+/* Loader */
+#loader {
+  min-height: 100vh;
+  background-color: #034f84;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#loader-top {
+  min-height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#loading-div {
+  min-height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+#loader-top .material-icons { font-size: 4.5em; }
+#loader-text { font-size: 1.265em; }
+
+/* Main screen */
+#main {
+  flex-direction: column;
+  justify-content: space-evenly;
+  background-color: #034f84;
+  color: #fff;
+  min-height: 100vh;
+  display: none;
+}
+#main-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5em;
+  border-bottom: 1px solid #fff;
+}
+#main-top #welcome-Div {
+  font-family: 'Laila', sans-serif;
+  font-weight: 900;
+}
+
+/* Song list */
+#song-Div {
+  display: flex;
+  flex-direction: column;
+}
+.song {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 1%;
+  border-bottom: 1px solid #fff;
+}
+img {
+  height: 45px;
+  width: 45px;
+}
+.song-Details {
+  font-family: 'Laila', sans-serif;
+  font-weight: 600;
+  font-size: 0.75em;
+  padding: 0.5em;
+  flex-grow: 1;
+}
+.play-Bt { vertical-align: middle; }
